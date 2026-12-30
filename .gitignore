@@ -1,0 +1,24 @@
+# Generated binaries, archives and build outputs
+/dist/
+/artifacts/
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.zip
+
+# Local editor state
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+
+# Local settings and transient files
+转存位置.txt
+*.tmp
+*.log
+Thumbs.db
+Desktop.ini
+.DS_Store
