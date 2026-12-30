@@ -52,6 +52,7 @@ try {
     $archive = [IO.Compression.ZipFile]::Open($zip, [IO.Compression.ZipArchiveMode]::Create)
     try {
         [void][IO.Compression.ZipFileExtensions]::CreateEntryFromFile($archive, $exe, $exeName)
+        [void][IO.Compression.ZipFileExtensions]::CreateEntryFromFile($archive, (Join-Path $PSScriptRoot 'LICENSE'), 'LICENSE')
         if (Test-Path -LiteralPath $quickStart -PathType Leaf) {
             [void][IO.Compression.ZipFileExtensions]::CreateEntryFromFile($archive, $quickStart, 'QUICKSTART.txt')
         }

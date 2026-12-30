@@ -79,4 +79,9 @@ Get-FileHash .\VideoTransfer-v2.1.0-win-x64.zip -Algorithm SHA256
 
 反馈问题时请提供软件版本、Windows 版本、操作步骤和错误提示。请隐去私人路径、账号和壁纸内容。
 
-本工具由第三方独立开发，与 Valve 和 Wallpaper Engine 无官方关联。请尊重壁纸作者的授权范围。仓库尚未指定开源许可证。
+本工具由第三方独立开发，与 Valve 和 Wallpaper Engine 无官方关联。请尊重壁纸作者的授权范围。
+## 开源许可证
+
+本项目的软件和配套文档采用 [MIT 许可证](LICENSE)，版权署名为 Force8127。允许使用、修改、再分发和商用，无需公开修改后的源码。分发软件副本或其重要部分时，请保留版权声明和许可声明。
+
+本许可不授予第三方壁纸、Steam 或 Wallpaper Engine 的任何权利。
